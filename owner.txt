@@ -1,0 +1,16 @@
+USER STORIES - OWNER
+
+US8 | View sales and inventory reports
+- Goal: As an owner, I want to check sales and inventory reports to make smarter business decisions.
+- Acceptance Criteria: Once I pick a time range, the system generates accurate sales, inventory, and profit reports.
+- Module: Reporting
+
+US10 | Manage supplier information
+- Goal: As an owner, I want to keep supplier details organized to ensure a smooth product supply chain.
+- Acceptance Criteria: I can add new suppliers or edit existing supplier profiles and save the updates without any issues.
+- Module: Supplier Management
+
+US15 | Manage user roles and permissions
+- Goal: As an owner, I want to manage staff roles and permissions to keep the system secure.
+- Acceptance Criteria: I can assign roles (Retailer, Shop Manager, Delivery Man) and set what each role is allowed to access.
+- Module: Authentication / Admin

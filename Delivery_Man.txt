@@ -1,0 +1,18 @@
+User Stories – Delivery Man
+
+
+US11 | Check assigned deliveries
+
+Benefits: Better handling of deliveries
+
+Acceptance Criteria: Upon logging in, I am able to check the list of orders assigned for delivery that day, along with their address and contacts.
+
+Feature: Delivery Management
+
+US12 | Change delivery status
+
+Benefits: Better tracking of order status
+
+Acceptance Criteria: I am able to update the orders’ statuses from delivered, pending, or unsuccessful.
+
+Feature: Delivery Management

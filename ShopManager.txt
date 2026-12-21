@@ -1,0 +1,43 @@
+USER STORIES - SHOP MANAGER
+
+US2 - Add new shoe products
+As a shop manager, I want to add new shoes so I can sell them.
+Benefit: New products can be sold.
+Acceptance: I can enter the shoe name, brand, size, category, price and quantity. After saving, the shoes should appear in the product list.
+Feature Area: Product Management
+
+US3 - Update product details
+As a shop manager, I want to change product details when needed.
+Benefit: Product details stay correct.
+Acceptance: I can edit and save the details of a product. The new details should appear after saving.
+Feature Area: Product Management
+
+US4 - Manage stock
+As a shop manager, I want to keep track of the stock.
+Benefit: I can see how many products are available.
+Acceptance: The stock quantity should update automatically after a sale, purchase or return.
+Feature Area: Inventory Management
+
+US5 - Add customer information
+As a shop manager, I want to save customer details.
+Benefit: I can find customer information easily.
+Acceptance: I can enter and save customer details. A new customer profile should be created.
+Feature Area: Customer Management
+
+US6 - Create an order
+As a shop manager, I want to create wholesale and retail orders.
+Benefit: I can handle orders faster.
+Acceptance: I can select a customer, choose products and enter the quantity. After saving, the order should have a confirmed status.
+Feature Area: Order Management
+
+US7 - Generate an invoice
+As a shop manager, I want to create an invoice for an order.
+Benefit: I can give the customer a correct bill.
+Acceptance: The system should automatically create and save an invoice with the correct total amount.
+Feature Area: Sales & Billing
+
+US9 - Check low stock
+As a shop manager, I want to know when a product is running out.
+Benefit: I can order more products on time.
+Acceptance: If a product goes below the minimum stock level, the system should mark that product and send an alert.
+Feature Area: Inventory Management
